@@ -1,0 +1,6 @@
+{
+  "node":"G-07","version":"2.4.0","environment":"production",
+  "control":{"endpoint":"#control","requiredRole":"operator","authMode":"local"},
+  "registry":{"lastSync":"2026-12-26T14:32:18+03:00","dataset":"CAL-02"},
+  "maintenance":{"archive":"archive/ops-2026/","revision":"r117","keyId":"k-000"}
+}

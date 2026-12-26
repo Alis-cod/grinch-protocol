@@ -1,0 +1,11 @@
+{
+  "deployment": "GR-00",
+  "revision": 117,
+  "rollback": "r116",
+  "classification": "internal",
+  "calendar": ["2026-12-31","2027-01-01"],
+  "user": "g07.operator",
+  "credentialEncoding":"base64",
+  "credentialRef": "operator.bak",
+  "scope": ["calendar","dispatch","presentation"]
+}
